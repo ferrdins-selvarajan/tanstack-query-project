@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Loading">
+  <circle cx="24" cy="24" r="20" fill="none" stroke="#aa3bff" stroke-opacity="0.15" stroke-width="4"/>
+  <circle cx="24" cy="24" r="20" fill="none" stroke="#aa3bff" stroke-width="4" stroke-linecap="round" stroke-dasharray="32 126">
+    <animateTransform attributeName="transform" type="rotate" from="0 24 24" to="360 24 24" dur="0.9s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-dasharray" values="8 126;64 126;8 126" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>
